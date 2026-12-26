@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# antigravity-kit — Author: Hoài Hưng (https://github.com/hoaihung)
 set -euo pipefail
 
 LANG_CHOICE="en"
@@ -27,6 +28,7 @@ HOOKS_DST="$CONFIG_DIR/hooks"
 SKILLS_DST="$CONFIG_DIR/skills"
 TS="$(date +%Y%m%d-%H%M%S)"
 
+echo "Installing antigravity-kit by Hoài Hưng (https://github.com/hoaihung)..."
 mkdir -p "$GEMINI_HOME" "$HOOKS_DST" "$SKILLS_DST"
 
 # 1. Backup & install global rule

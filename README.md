@@ -1,5 +1,7 @@
 # antigravity-kit
 
+*Created by [Hoài Hưng](https://github.com/hoaihung)*
+
 **[Tiếng Việt](README.vi.md)** | **English**
 
 **Active Governance for Google Antigravity** — a lightweight, battle-tested starter kit combining a crisp engineering rule (`GEMINI.md`), **4 mechanical Node.js lifecycle hooks**, **4-tier deep testing**, and **Google AI Pro quota-aware model routing**.
@@ -37,7 +39,7 @@ Requirements: **Node.js `>= 18`** and **Git**. Existing `~/.gemini/GEMINI.md` an
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/<your-username>/antigravity-kit.git
+git clone https://github.com/hoaihung/antigravity-kit.git
 cd antigravity-kit
 
 # Default: English rule (recommended — saves ~30–40% tokens/turn)
@@ -49,7 +51,7 @@ cd antigravity-kit
 
 ### macOS / Linux (Bash)
 ```bash
-git clone https://github.com/<your-username>/antigravity-kit.git
+git clone https://github.com/hoaihung/antigravity-kit.git
 cd antigravity-kit
 
 # Default: English rule
@@ -82,6 +84,12 @@ This repository contains **only original files** and does not redistribute third
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) — Official GreenSock GSAP skills (core, ScrollTrigger, plugins, performance)
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — React/Next.js performance & web design guidelines
 - [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) — 16 programmatic 1080×1920 motion-graphic scene styles
+
+---
+
+## Author
+
+Created and maintained by **Hoài Hưng** — [@hoaihung](https://github.com/hoaihung)
 
 ---
 

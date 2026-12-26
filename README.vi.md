@@ -1,5 +1,7 @@
 # antigravity-kit
 
+*Tác giả: [Hoài Hưng](https://github.com/hoaihung)*
+
 **Tiếng Việt** | **[English](README.md)**
 
 **Active Governance cho Google Antigravity** — bộ khởi tạo gọn nhẹ, thực chiến gồm Global Rule (`GEMINI.md`), **4 lifecycle hooks Node.js chạy thật**, quy trình **test sâu 4 tầng**, và **điều phối model tối ưu quota Google AI Pro**.
@@ -30,7 +32,7 @@
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/<your-username>/antigravity-kit.git
+git clone https://github.com/hoaihung/antigravity-kit.git
 cd antigravity-kit
 
 # Mặc định: Rule tiếng Anh (tiết kiệm ~30–40% token/lượt — bạn vẫn chat & làm app tiếng Việt bình thường)
@@ -42,7 +44,7 @@ cd antigravity-kit
 
 ### macOS / Linux (Bash)
 ```bash
-git clone https://github.com/<your-username>/antigravity-kit.git
+git clone https://github.com/hoaihung/antigravity-kit.git
 cd antigravity-kit
 
 ./install.sh            # Tiếng Anh (mặc định)
@@ -67,6 +69,12 @@ node tests/hooks.test.mjs
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
 - [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
+
+---
+
+## Tác giả
+
+Phát triển và duy trì bởi **Hoài Hưng** — [@hoaihung](https://github.com/hoaihung)
 
 ---
 

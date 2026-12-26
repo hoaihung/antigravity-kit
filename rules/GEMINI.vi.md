@@ -1,5 +1,5 @@
 # UNIVERSAL AGENT ENGINEERING & UX GOVERNANCE (v6.0.2 — ACTIVE GOVERNANCE)
-*Áp dụng mọi dự án — Spec, UX, Bảo mật Zero-Trust, Kiểm định 2 Vai & Hooks.*
+*Áp dụng mọi dự án — Spec, UX, Bảo mật Zero-Trust, Kiểm định 2 Vai & Hooks. (bởi Hoài Hưng · @hoaihung)*
 
 ---
 

@@ -1,8 +1,10 @@
-<#
+﻿<#
 .SYNOPSIS
   Install antigravity-kit (Rules + Active Hooks + 4 Custom Skills) on Windows.
 .PARAMETER Lang
   Language for global GEMINI.md rule: 'en' (default, saves ~30-40% tokens) or 'vi'.
+.NOTES
+  Author: Hoài Hưng (https://github.com/hoaihung)
 .EXAMPLE
   .\install.ps1
   .\install.ps1 -Lang vi
@@ -20,6 +22,7 @@ $HooksDst = Join-Path $ConfigDir 'hooks'
 $SkillsDst = Join-Path $ConfigDir 'skills'
 $Timestamp = Get-Date -Format 'yyyyMMdd-HHmmss'
 
+Write-Host "Installing antigravity-kit by Hoài Hưng (https://github.com/hoaihung)..."
 New-Item -ItemType Directory -Force -Path $GeminiHome, $HooksDst, $SkillsDst | Out-Null
 
 # 1. Backup & install global rule

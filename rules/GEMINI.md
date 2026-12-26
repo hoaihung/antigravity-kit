@@ -1,5 +1,5 @@
 # UNIVERSAL AGENT ENGINEERING & UX GOVERNANCE (v6.0.2 — ACTIVE GOVERNANCE)
-*Applies across projects — Spec, UX, Zero-Trust Security, Dual Verification & Active Hooks.*
+*Applies across projects — Spec, UX, Zero-Trust Security, Dual Verification & Active Hooks. (by Hoài Hưng · @hoaihung)*
 
 ---
 

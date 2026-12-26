@@ -1,3 +1,4 @@
+// antigravity-kit by Hoài Hưng (@hoaihung) — https://github.com/hoaihung/antigravity-kit — MIT License
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
